@@ -168,115 +168,145 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
   test.drop('Survived', axis=1, inplace=True)
 [Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.4s
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.7s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    1.0s
+[Parallel(n_jobs=-1)]: Done 1784 tasks      | elapsed:    1.4s
+[Parallel(n_jobs=-1)]: Done 2434 tasks      | elapsed:    1.8s
+[Parallel(n_jobs=-1)]: Done 2500 out of 2500 | elapsed:    1.8s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
+[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.3s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.5s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.9s
+[Parallel(n_jobs=-1)]: Done 1784 tasks      | elapsed:    1.2s
+[Parallel(n_jobs=-1)]: Done 2434 tasks      | elapsed:    1.6s
+[Parallel(n_jobs=-1)]: Done 2500 out of 2500 | elapsed:    1.6s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
+[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.3s
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.6s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    1.1s
+[Parallel(n_jobs=-1)]: Done 1784 tasks      | elapsed:    1.4s
+[Parallel(n_jobs=-1)]: Done 2434 tasks      | elapsed:    1.8s
+[Parallel(n_jobs=-1)]: Done 2500 out of 2500 | elapsed:    1.9s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
 [Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.5s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.8s
+[Parallel(n_jobs=-1)]: Done 1784 tasks      | elapsed:    1.3s
+[Parallel(n_jobs=-1)]: Done 2434 tasks      | elapsed:    1.8s
+[Parallel(n_jobs=-1)]: Done 2500 out of 2500 | elapsed:    1.8s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.3s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.3s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
 [Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
-[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    1.0s finished
+[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.4s
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.9s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    1.6s
+[Parallel(n_jobs=-1)]: Done 1784 tasks      | elapsed:    2.0s
+[Parallel(n_jobs=-1)]: Done 2434 tasks      | elapsed:    2.6s
+[Parallel(n_jobs=-1)]: Done 2500 out of 2500 | elapsed:    2.6s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.3s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.3s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
-[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    1.0s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 2434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 2500 out of 2500 | elapsed:    0.2s finished
 X_train shape: (891, 26)
 y_train shape: (891,)
 X_test shape: (418, 26)
 Fold 1
 
-Fold 1 OOB Score: 0.8567415730337079
+Fold 1 OOB Score: 0.8581460674157303
 
 Fold 2
 
@@ -292,15 +322,15 @@ Fold 4 OOB Score: 0.8373071528751753
 
 Fold 5
 
-Fold 5 OOB Score: 0.8401122019635343
+Fold 5 OOB Score: 0.8415147265077139
 
-Average OOB Score: 0.8451211056305845
+Average OOB Score: 0.8456825094158249
 ---
-oob:          0.845121
-time: 8.7
+oob:          0.845683
+time: 16.0
 N_folds:      5
 seed:      42
-n_estimaors:   1750
+n_estimaors:   2500
 max_depth:        8
 min_samples_split:     4
 min_samples_leaf:            4
