@@ -16,3 +16,4 @@ bc9b8f8	0.848207	discard	age bins 6->4
 d7749c9	0.853819	keep	fare bins 13->9
 b98a3c8	0.851574	discard	fare bins 9->7
 babcc35	0.851013	discard	fare bins 9->11
+8d261c0	0.853819	keep	remove StandardScaler (simplification win - same score)
