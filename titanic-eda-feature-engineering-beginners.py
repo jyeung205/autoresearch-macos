@@ -104,7 +104,7 @@ joined.drop('Cabin', inplace=True, axis=1)
 
 joined['Fare'] = pd.qcut(joined['Fare'], 13)
 
-joined['Age'] = pd.qcut(joined['Age'], 10)
+joined['Age'] = pd.qcut(joined['Age'], 6)
 
 
 # ### 3.6 Family Size

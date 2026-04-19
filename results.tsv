@@ -2,3 +2,11 @@ commit	oob	status	description
 000cffd	0.845121	keep	baseline (n_estimators=1750 max_depth=8 min_samples_split=4 min_samples_leaf=4 max_features=log2)
 e91691a	0.845683	keep	increase n_estimators to 2500
 c6e4d26	0.850451	keep	switch max_features to sqrt
+59b5c4a	0.845964	discard	reduce min_samples_split/leaf to 2
+95b1485	0.848207	discard	reduce max_depth to 7
+721cc88	0.848488	discard	increase max_depth to 9
+ea25cf8	0.847084	discard	try min_samples_split/leaf=3
+a5c11d5	0.845402	discard	try max_samples=0.8
+08da7b6	0.845402	discard	fare bins 13->6
+228a910	0.849329	discard	n_estimators=3000
+d318865	0.845401	discard	add Is_Child and Woman_or_Child features
