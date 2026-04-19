@@ -169,27 +169,6 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
 [Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
-[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.3s
 [Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
 [Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
@@ -200,7 +179,7 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
@@ -213,7 +192,49 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
 [Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
 [Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.8s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
+[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
+[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
+[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
 [Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    1.0s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
@@ -234,36 +255,15 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
 [Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
 [Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.3s finished
+[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.7s
+[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    1.0s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
 [Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
-[Parallel(n_jobs=-1)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=-1)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=-1)]: Done 184 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=-1)]: Done 434 tasks      | elapsed:    0.2s
-[Parallel(n_jobs=-1)]: Done 784 tasks      | elapsed:    0.4s
-[Parallel(n_jobs=-1)]: Done 1234 tasks      | elapsed:    0.6s
-[Parallel(n_jobs=-1)]: Done 1750 out of 1750 | elapsed:    0.9s finished
-[Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
-[Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 434 tasks      | elapsed:    0.0s
-[Parallel(n_jobs=8)]: Done 784 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1234 tasks      | elapsed:    0.1s
-[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.1s finished
+[Parallel(n_jobs=8)]: Done 1750 out of 1750 | elapsed:    0.2s finished
 [Parallel(n_jobs=8)]: Using backend ThreadingBackend with 8 concurrent workers.
 [Parallel(n_jobs=8)]: Done  34 tasks      | elapsed:    0.0s
 [Parallel(n_jobs=8)]: Done 184 tasks      | elapsed:    0.0s
@@ -297,7 +297,7 @@ Fold 5 OOB Score: 0.8401122019635343
 Average OOB Score: 0.8451211056305845
 ---
 oob:          0.845121
-time: 8.2
+time: 8.7
 N_folds:      5
 seed:      42
 n_estimaors:   1750
