@@ -102,7 +102,7 @@ joined.drop('Cabin', inplace=True, axis=1)
 
 # ### 3.5 Fare & Age: Binning into groups
 
-joined['Fare'] = pd.qcut(joined['Fare'], 13)
+joined['Fare'] = pd.qcut(joined['Fare'], 9)
 
 joined['Age'] = pd.qcut(joined['Age'], 6)
 
