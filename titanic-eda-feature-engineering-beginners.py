@@ -342,7 +342,7 @@ N_ESTIMATORS = 2500
 MAX_DEPTH = 8
 MIN_SAMPLES_SPLIT = 4
 MIN_SAMPLES_LEAF = 4
-MAX_FEATURES = 'log2'
+MAX_FEATURES = 'sqrt'
 
 rf = RandomForestClassifier(criterion='gini',
                            n_estimators=N_ESTIMATORS,
