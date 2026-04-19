@@ -13,3 +13,4 @@ d318865	0.845401	discard	add Is_Child and Woman_or_Child features
 2f4789e	0.851854	keep	age bins 10->6
 bc9b8f8	0.848207	discard	age bins 6->4
 7a1bf95	0.850732	discard	age bins 6->8
+d7749c9	0.853819	keep	fare bins 13->9
