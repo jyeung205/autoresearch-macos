@@ -339,7 +339,7 @@ print('X_test shape: {}'.format(test.shape))
 
 SEED = 42
 N_ESTIMATORS = 2500
-MAX_DEPTH = 8
+MAX_DEPTH = 9
 MIN_SAMPLES_SPLIT = 4
 MIN_SAMPLES_LEAF = 4
 MAX_FEATURES = 'sqrt'
