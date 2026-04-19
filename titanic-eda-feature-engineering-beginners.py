@@ -338,7 +338,7 @@ print('X_test shape: {}'.format(test.shape))
 # # 5. Modelling
 
 SEED = 42
-N_ESTIMATORS = 1750
+N_ESTIMATORS = 2500
 MAX_DEPTH = 8
 MIN_SAMPLES_SPLIT = 4
 MIN_SAMPLES_LEAF = 4
