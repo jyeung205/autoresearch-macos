@@ -10,3 +10,4 @@ a5c11d5	0.845402	discard	try max_samples=0.8
 08da7b6	0.845402	discard	fare bins 13->6
 228a910	0.849329	discard	n_estimators=3000
 d318865	0.845401	discard	add Is_Child and Woman_or_Child features
+2f4789e	0.851854	keep	age bins 10->6
