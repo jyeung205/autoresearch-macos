@@ -327,8 +327,8 @@ xtrain = train.drop('Survived', axis=1)
 # In[43]:
 
 
-xtrain = StandardScaler().fit_transform(xtrain)
-xtest = StandardScaler().fit_transform(test)
+xtrain = xtrain.values
+xtest = test.values
 
 print('X_train shape: {}'.format(xtrain.shape))
 print('y_train shape: {}'.format(ytrain.shape))
